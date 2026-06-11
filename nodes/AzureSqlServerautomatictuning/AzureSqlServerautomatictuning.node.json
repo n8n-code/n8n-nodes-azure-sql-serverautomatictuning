@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureSqlServerautomatictuning",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-sql-serverautomatictuning"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-sql-serverautomatictuning?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
